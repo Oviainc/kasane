@@ -1,0 +1,124 @@
+buyer,vendor,doc_type,invoice_number,po_number,doc_date,amount,tax,status
+Distribution Riviere-Nord,Plastiques Saint-Laurent,invoice,PS-3091,PO-7731,2026-06-02,864.20,112.35,paid
+Distribution Riviere-Nord,Plastiques Saint-Laurent,invoice,PS-7103,PO-6103,2026-01-30,2191.85,284.94,paid
+Distribution Riviere-Nord,Equipement Froid Boreal,invoice,FB-7019,,2026-11-20,4708.81,612.15,paid
+Distribution Riviere-Nord,Produits Sanitaires Verdal,invoice,VS-7054,,2026-07-07,4404.49,572.58,unpaid
+Distribution Riviere-Nord,Transport Charbonneau,invoice,TR-7032,PO-6032,2026-11-12,2241.45,291.39,paid
+Distribution Riviere-Nord,Transport Charbonneau,invoice,TR-7002,PO-6002,2026-07-02,4738.53,616.01,paid
+Distribution Riviere-Nord,Equipement Froid Boreal,invoice,FB-7099,,2026-04-28,1323.66,172.08,unpaid
+Distribution Riviere-Nord,Produits Sanitaires Verdal,invoice,VS-204,PO-2214,2026-07-15,512.90,66.68,paid
+Distribution Riviere-Nord,Huiles et Lubrifiants Prevert,invoice,HP-7106,PO-6106,2026-08-28,779.75,101.37,paid
+Distribution Riviere-Nord,Plastiques Saint-Laurent,invoice,PS-7043,PO-6043,2026-08-26,4734.38,615.47,paid
+Distribution Riviere-Nord,Quincaillerie Beaubien,invoice,QB-7077,PO-6077,2026-01-13,2075.39,269.80,paid
+Distribution Riviere-Nord,Huiles et Lubrifiants Prevert,invoice,HP-7066,PO-6066,2026-04-09,1134.81,147.53,unpaid
+Distribution Riviere-Nord,Huiles et Lubrifiants Prevert,invoice,HP-7016,PO-6016,2026-11-02,3390.00,440.70,paid
+Distribution Riviere-Nord,MetalPro ltee,invoice,MP-7061,PO-6061,2026-02-14,955.68,124.24,paid
+Distribution Riviere-Nord,MetalPro ltee,invoice,MP-7011,PO-6011,2026-02-11,1003.50,130.46,paid
+Distribution Riviere-Nord,Transport Charbonneau,invoice,TR-7062,PO-6062,2026-04-21,4328.44,562.70,paid
+Distribution Riviere-Nord,Unibec inc.,invoice,UB-7090,PO-6090,2026-06-02,2541.27,330.37,unpaid
+Distribution Riviere-Nord,Huiles et Lubrifiants Prevert,credit_memo,CM-077,,2026-08-19,1025.50,133.31,unapplied
+Distribution Riviere-Nord,Papier et Bureau Laurentien,invoice,PB-7018,PO-6018,2026-03-12,4759.72,618.76,unpaid
+Distribution Riviere-Nord,Plastiques Saint-Laurent,invoice,PS-7083,PO-6083,2026-01-27,961.78,125.03,paid
+Distribution Riviere-Nord,Papier et Bureau Laurentien,invoice,PB-7088,PO-6088,2026-06-26,1350.16,175.52,paid
+Distribution Riviere-Nord,Transport Charbonneau,invoice,TR-7042,PO-6042,2026-08-24,3665.57,476.52,unpaid
+Distribution Riviere-Nord,Unibec inc.,invoice,UB-7060,PO-6060,2026-05-23,2954.11,384.03,unpaid
+Distribution Riviere-Nord,Transport Charbonneau,invoice,TR-7022,PO-6022,2026-03-10,1397.54,181.68,paid
+Distribution Riviere-Nord,MetalPro ltee,invoice,MP-7091,PO-6091,2026-09-10,3703.55,481.46,paid
+Distribution Riviere-Nord,Plastiques Saint-Laurent,invoice,PS-7053,PO-6053,2026-06-15,480.83,62.51,paid
+Distribution Riviere-Nord,Unibec inc.,invoice,UB-7040,PO-6040,2026-01-18,3354.31,436.06,paid
+Distribution Riviere-Nord,Equipement Froid Boreal,invoice,FB-7029,,2026-02-06,3501.60,455.21,paid
+Distribution Riviere-Nord,Cartonnerie du Nord,invoice,CN-7035,PO-6035,2026-06-01,4252.13,552.78,paid
+Distribution Riviere-Nord,Unibec inc.,invoice,UB-7010,PO-6010,2026-11-19,4621.10,600.74,paid
+Distribution Riviere-Nord,Plastiques Saint-Laurent,invoice,PS-7073,PO-6073,2026-01-21,3976.15,516.90,paid
+Distribution Riviere-Nord,Unibec inc.,invoice,UB-7000,PO-6000,2026-03-17,2823.46,367.05,unpaid
+Distribution Riviere-Nord,Equipement Froid Boreal,invoice,FB-7079,,2026-07-22,3959.25,514.70,paid
+Distribution Riviere-Nord,Produits Sanitaires Verdal,invoice,VS-7094,,2026-07-17,1312.84,170.67,paid
+Distribution Riviere-Nord,Quincaillerie Beaubien,invoice,QB-7007,PO-6007,2026-05-05,1675.06,217.76,paid
+Distribution Riviere-Nord,Transport Charbonneau,invoice,TR-7082,PO-6082,2026-03-31,1001.63,130.21,paid
+Distribution Riviere-Nord,Transport Charbonneau,invoice,TR-7012,PO-6012,2026-06-21,1008.18,131.06,unpaid
+Distribution Riviere-Nord,Equipement Froid Boreal,invoice,FB-7049,,2026-06-19,4305.80,559.75,paid
+Distribution Riviere-Nord,Transport Charbonneau,invoice,TR-7072,PO-6072,2026-10-09,1905.35,247.70,unpaid
+Distribution Riviere-Nord,Papier et Bureau Laurentien,invoice,PB-7078,PO-6078,2026-10-22,1563.78,203.29,unpaid
+Distribution Riviere-Nord,MetalPro ltee,invoice,MP-7051,PO-6051,2026-10-25,1629.24,211.80,unpaid
+Distribution Riviere-Nord,Papier et Bureau Laurentien,invoice,PB-7038,PO-6038,2026-05-09,1768.73,229.93,paid
+Distribution Riviere-Nord,Quincaillerie Beaubien,invoice,QB-7107,PO-6107,2026-01-11,3348.97,435.37,paid
+Distribution Riviere-Nord,Unibec inc.,invoice,UB-7020,PO-6020,2026-05-25,2180.14,283.42,paid
+Distribution Riviere-Nord,Produits Sanitaires Verdal,invoice,VS-7074,,2026-10-18,1951.08,253.64,paid
+Distribution Riviere-Nord,Plastiques Saint-Laurent,invoice,PS-7063,PO-6063,2026-02-05,959.23,124.70,unpaid
+Distribution Riviere-Nord,Plastiques Saint-Laurent,invoice,PS-7003,PO-6003,2026-02-20,3496.31,454.52,unpaid
+Distribution Riviere-Nord,Equipement Froid Boreal,invoice,FB-7069,,2026-08-05,3396.81,441.59,unpaid
+Distribution Riviere-Nord,Quincaillerie Beaubien,invoice,QB-7047,PO-6047,2026-08-10,3849.22,500.40,paid
+Distribution Riviere-Nord,Quincaillerie Beaubien,invoice,QB-7027,PO-6027,2026-02-26,4027.76,523.61,unpaid
+Distribution Riviere-Nord,Huiles et Lubrifiants Prevert,invoice,HP-7056,PO-6056,2026-04-16,2247.31,292.15,paid
+Distribution Riviere-Nord,Equipement Froid Boreal,invoice,FB-7009,,2026-10-28,2495.79,324.45,unpaid
+Distribution Riviere-Nord,Quincaillerie Beaubien,invoice,QB-7057,PO-6057,2026-07-03,995.33,129.39,unpaid
+Distribution Riviere-Nord,Produits Sanitaires Verdal,invoice,VS-7084,,2026-06-07,146.46,19.04,unpaid
+Distribution Riviere-Nord,Produits Sanitaires Verdal,invoice,VS-7104,,2026-08-30,2274.20,295.65,paid
+Distribution Riviere-Nord,Produits Sanitaires Verdal,invoice,VS-7044,,2026-07-11,2340.24,304.23,paid
+Distribution Riviere-Nord,Quincaillerie Beaubien,invoice,QB-7037,PO-6037,2026-05-06,685.87,89.16,paid
+Distribution Riviere-Nord,MetalPro ltee,invoice,MP-7101,PO-6101,2026-02-01,872.37,113.41,paid
+Distribution Riviere-Nord,Quincaillerie Beaubien,invoice,QB-7017,PO-6017,2026-06-13,1353.86,176.00,paid
+Distribution Riviere-Nord,Transport Charbonneau,invoice,TR-881,PO-5521,2026-05-06,2150.75,279.60,paid
+Distribution Riviere-Nord,Huiles et Lubrifiants Prevert,invoice,HP-7026,PO-6026,2026-09-22,759.05,98.68,paid
+Distribution Riviere-Nord,Produits Sanitaires Verdal,invoice,VS-7034,,2026-04-15,354.98,46.15,paid
+Distribution Riviere-Nord,Cartonnerie du Nord,invoice,CN-7005,PO-6005,2026-01-05,3196.19,415.50,paid
+Distribution Riviere-Nord,Equipement Froid Boreal,invoice,NC-552,,2026-09-03,-268.40,34.89,unpaid
+Distribution Riviere-Nord,MetalPro ltee,invoice,MP-7041,PO-6041,2026-05-08,2382.89,309.78,paid
+Distribution Riviere-Nord,MetalPro ltee,invoice,MP-7031,PO-6031,2026-03-21,1298.93,168.86,paid
+Distribution Riviere-Nord,Huiles et Lubrifiants Prevert,invoice,HP-7006,PO-6006,2026-02-24,4325.21,562.28,unpaid
+Distribution Riviere-Nord,Cartonnerie du Nord,invoice,CN-7095,PO-6095,2026-09-22,3568.94,463.96,paid
+Distribution Riviere-Nord,Cartonnerie du Nord,invoice,CN-7045,PO-6045,2026-02-15,4281.25,556.56,unpaid
+Distribution Riviere-Nord,Papier et Bureau Laurentien,invoice,PB-7048,PO-6048,2026-08-07,2684.55,348.99,unpaid
+Distribution Riviere-Nord,Papier et Bureau Laurentien,invoice,PB-7098,PO-6098,2026-06-03,3264.70,424.41,paid
+Distribution Riviere-Nord,Unibec inc.,invoice,UB-7080,PO-6080,2026-07-08,4462.52,580.13,paid
+Distribution Riviere-Nord,Quincaillerie Beaubien,invoice,QB-7067,PO-6067,2026-10-23,2352.68,305.85,paid
+Distribution Riviere-Nord,Unibec inc.,invoice,UB-7050,PO-6050,2026-10-21,67.59,8.79,paid
+Distribution Riviere-Nord,Papier et Bureau Laurentien,invoice,PB-7068,PO-6068,2026-08-13,2278.76,296.24,paid
+Distribution Riviere-Nord,Produits Sanitaires Verdal,invoice,VS-118,PO-2214,2026-07-10,512.90,66.68,paid
+Distribution Riviere-Nord,Huiles et Lubrifiants Prevert,invoice,HP-7086,PO-6086,2026-09-17,1859.41,241.72,paid
+Distribution Riviere-Nord,Cartonnerie du Nord,invoice,CN-7085,PO-6085,2026-08-10,603.18,78.41,paid
+Distribution Riviere-Nord,Cartonnerie du Nord,invoice,CN-7025,PO-6025,2026-08-05,3422.22,444.89,paid
+Distribution Riviere-Nord,Cartonnerie du Nord,invoice,CN-7055,PO-6055,2026-03-25,1687.00,219.31,paid
+Distribution Riviere-Nord,Unibec inc.,invoice,UB-7030,PO-6030,2026-07-29,2314.98,300.95,unpaid
+Distribution Riviere-Nord,MetalPro ltee,invoice,MP-7071,PO-6071,2026-08-06,4461.34,579.97,paid
+Distribution Riviere-Nord,Cartonnerie du Nord,invoice,CN-7075,PO-6075,2026-10-06,1532.67,199.25,unpaid
+Distribution Riviere-Nord,MetalPro ltee,invoice,MP-7001,PO-6001,2026-02-03,1627.06,211.52,paid
+Distribution Riviere-Nord,Unibec inc.,invoice,UB-7100,PO-6100,2026-04-15,1117.04,145.22,paid
+Distribution Riviere-Nord,Quincaillerie Beaubien,credit_memo,CM-014,,2026-05-30,89.99,11.70,applied
+Distribution Riviere-Nord,Quincaillerie Beaubien,invoice,QB-7087,PO-6087,2026-06-26,2925.70,380.34,unpaid
+Distribution Riviere-Nord,Huiles et Lubrifiants Prevert,invoice,HP-7096,PO-6096,2026-04-21,1459.31,189.71,unpaid
+Distribution Riviere-Nord,Unibec inc.,invoice,INV-10452,PO-5501,2026-02-10,1284.60,167.00,unpaid
+Distribution Riviere-Nord,Produits Sanitaires Verdal,invoice,VS-7014,,2026-04-25,998.83,129.85,paid
+Distribution Riviere-Nord,Produits Sanitaires Verdal,invoice,VS-7024,,2026-08-30,2679.93,348.39,unpaid
+Distribution Riviere-Nord,UNIBEC,invoice,INV-10452,PO-5501,2026-02-10,1284.60,167.00,unpaid
+Distribution Riviere-Nord,Papier et Bureau Laurentien,invoice,PB-7008,PO-6008,2026-07-17,1306.97,169.91,paid
+Distribution Riviere-Nord,Cartonnerie du Nord,invoice,CN-7065,PO-6065,2026-08-27,990.69,128.79,paid
+Distribution Riviere-Nord,Equipement Froid Boreal,invoice,FB-7039,,2026-08-14,4227.34,549.55,unpaid
+Distribution Riviere-Nord,MetalPro ltee,invoice,MP-2210,PO-5510,2026-03-04,3940.00,512.20,paid
+Distribution Riviere-Nord,Transport Charbonneau,invoice,TR-7102,PO-6102,2026-03-11,209.68,27.26,unpaid
+Distribution Riviere-Nord,Cartonnerie du Nord,invoice,CN-7015,PO-6015,2026-02-21,1275.72,165.84,unpaid
+Distribution Riviere-Nord,TRANSPORT CHARBONNEAU,invoice,881,PO-5521,2026-05-21,2150.75,279.60,paid
+Distribution Riviere-Nord,Quincaillerie Beaubien,invoice,QB-7097,PO-6097,2026-05-23,3851.69,500.72,paid
+Distribution Riviere-Nord,Unibec inc.,credit_memo,CM-090,,2026-03-27,150.00,19.50,applied
+Distribution Riviere-Nord,Papier et Bureau Laurentien,invoice,PB-7058,PO-6058,2026-06-12,1597.06,207.62,paid
+Distribution Riviere-Nord,METALPRO,invoice,002210,PO-5510,2026-03-19,3940.00,512.20,unpaid
+Distribution Riviere-Nord,Huiles et Lubrifiants Prevert,invoice,HP-7076,PO-6076,2026-09-17,3075.10,399.76,paid
+Distribution Riviere-Nord,Produits Sanitaires Verdal,invoice,VS-7064,,2026-02-07,2450.74,318.60,paid
+Distribution Riviere-Nord,Papier et Bureau Laurentien,invoice,PB-7028,PO-6028,2026-05-03,419.24,54.50,paid
+Distribution Riviere-Nord,Huiles et Lubrifiants Prevert,invoice,HP-7046,PO-6046,2026-10-19,1506.53,195.85,paid
+Distribution Riviere-Nord,Equipement Froid Boreal,invoice,FB-7059,,2026-10-03,1529.69,198.86,paid
+Distribution Riviere-Nord,Transport Charbonneau,invoice,TR-7052,PO-6052,2026-09-14,2649.86,344.48,paid
+Distribution Riviere-Nord,Equipement Froid Boreal,invoice,FB-7089,,2026-10-25,84.97,11.05,paid
+Distribution Riviere-Nord,Huiles et Lubrifiants Prevert,invoice,HP-7036,PO-6036,2026-04-17,918.59,119.42,unpaid
+Distribution Riviere-Nord,Plastiques Saint-Laurent,invoice,PS-7033,PO-6033,2026-06-25,3966.47,515.64,unpaid
+Distribution Riviere-Nord,Unibec inc.,invoice,UB-7070,PO-6070,2026-05-14,2400.97,312.13,paid
+Distribution Riviere-Nord,Plastiques Saint-Laurent,invoice,PS-7023,PO-6023,2026-07-11,302.89,39.38,paid
+Distribution Riviere-Nord,Cartonnerie du Nord,credit_memo,CM-311,,2026-04-11,430.00,55.90,unapplied
+Distribution Riviere-Nord,Plastiques Saint-Laurent,invoice,PS-7093,PO-6093,2026-03-22,1688.67,219.53,unpaid
+Distribution Riviere-Nord,Transport Charbonneau,invoice,TR-7092,PO-6092,2026-02-19,4046.68,526.07,paid
+Distribution Riviere-Nord,Plastiques Saint-Laurent,invoice,PS-7013,PO-6013,2026-02-07,4125.18,536.27,paid
+Distribution Riviere-Nord,Produits Sanitaires Verdal,invoice,VS-7004,,2026-04-01,1530.88,199.01,paid
+Distribution Riviere-Nord,Cartonnerie du Nord,invoice,CN-7105,PO-6105,2026-04-05,2688.14,349.46,unpaid
+Distribution Riviere-Nord,MetalPro ltee,invoice,MP-7021,PO-6021,2026-06-19,4028.52,523.71,unpaid
+Distribution Riviere-Nord,MetalPro ltee,invoice,MP-7081,PO-6081,2026-06-01,901.14,117.15,unpaid
+Distribution Riviere-Nord,Plastiques Saint-Laurent,invoice,PS-3092,PO-7731,2026-06-08,864.24,112.35,unpaid
