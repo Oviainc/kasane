@@ -1,9 +1,11 @@
-# AP Sentinel — Paiement en Double Arrêté
+# Kasane — Paiement en Double Arrêté
+
+![Kasane](docs/banner.svg)
 
 A duplicate-payment and unapplied-credit sentinel for accounts
 payable (IDEA #32 in the OVIA income-ideas programme). A buyer's
 AP team pays thousands of supplier invoices a year with no second
-reading before the money leaves. AP Sentinel reads the payables
+reading before the money leaves. Kasane reads the payables
 ledger, matches every invoice against every other, and flags the
 leaks: the same bill entered twice, the bill already paid twice,
 and the supplier credit memo issued but never applied. It produces

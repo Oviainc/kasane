@@ -1,10 +1,12 @@
-# AP Sentinel — Paiement en Double Arrêté
+# Kasane — Paiement en Double Arrêté
+
+![Kasane](docs/banner.svg)
 
 Un sentinelle des paiements en double et des crédits non
 appliqués pour les comptes fournisseurs (IDÉE n° 32 du programme
 d'idées de revenus OVIA). L'équipe des comptes fournisseurs d'un
 acheteur paie des milliers de factures de fournisseurs par année
-sans aucune seconde lecture avant que l'argent parte. AP Sentinel
+sans aucune seconde lecture avant que l'argent parte. Kasane
 lit le grand livre des comptes à payer, compare chaque facture à
 toutes les autres, et signale les fuites : la même facture saisie
 deux fois, la facture déjà payée deux fois, et la note de crédit

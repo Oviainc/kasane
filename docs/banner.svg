@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#1d1b4b"/>
+  <g opacity="0.9">
+    <rect x="856" y="58" width="150" height="190" rx="10" fill="#ffffff" opacity="0.30"/>
+    <rect x="902" y="86" width="150" height="190" rx="10" fill="#f2b33d"/>
+    <rect x="926" y="116" width="102" height="10" fill="#1d1b4b" opacity="0.55"/>
+    <rect x="926" y="142" width="102" height="10" fill="#1d1b4b" opacity="0.55"/>
+    <rect x="926" y="168" width="66" height="10" fill="#1d1b4b" opacity="0.55"/>
+  </g>
+  <text x="60" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="84" fill="#ffffff" letter-spacing="6">KASANE</text>
+  <text x="64" y="205" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#f2b33d">Paiement en Double Arrêté — the duplicate-payment sentinel</text>
+  <text x="64" y="252" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#ffffff" opacity="0.65">Ovia Inc</text>
+</svg>

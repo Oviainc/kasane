@@ -1,10 +1,12 @@
-# AP Sentinel — Paiement en Double Arrêté
+# Kasane — Paiement en Double Arrêté
+
+![Kasane](docs/banner.svg)
 
 Un centinela de pagos duplicados y créditos sin aplicar para
 cuentas por pagar (IDEA n.º 32 del programa de ideas de ingresos
 de OVIA). El equipo de cuentas por pagar de un comprador paga
 miles de facturas de proveedores al año sin una segunda lectura
-antes de que el dinero salga. AP Sentinel lee el libro de
+antes de que el dinero salga. Kasane lee el libro de
 cuentas por pagar, compara cada factura con todas las demás y
 marca las fugas: la misma factura introducida dos veces, la
 factura ya pagada dos veces y la nota de crédito del proveedor
